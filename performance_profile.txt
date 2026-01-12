@@ -1,0 +1,29 @@
+========== FUNCTION PERFORMANCE PROFILE ==========
+
+Function Name             Calls        Total Time (s)  Avg Time (s)
+------------------------- ------------ --------------- ------------
+main                      1            0.077702        0.077702    
+main_workflow             1            0.042388        0.042388    
+initialize_system         1            0.000000        0.000000    
+process_data              3            0.073705        0.024568    
+helper_function_1         3            0.019690        0.006563    
+helper_function_2         3            0.005012        0.001671    
+
+
+========== FUNCTION CALL RELATIONSHIPS ==========
+
+Caller                    -> Callee                    Calls        Total Time (s) 
+------------------------- -> ------------------------- ------------ ---------------
+main                      -> main_workflow             1            0.000000       
+main_workflow             -> initialize_system         1            0.000000       
+main_workflow             -> process_data              1            0.000000       
+process_data              -> helper_function_1         3            0.000000       
+process_data              -> helper_function_2         3            0.019690       
+main                      -> process_data              2            0.104484       
+
+
+========== PROGRAM SUMMARY ==========
+Total program execution time: 0.218496 seconds
+Total functions instrumented: 6
+Total call relationships logged: 6
+Total events recorded: 35

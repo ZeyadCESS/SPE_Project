@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1768224803 source:g:\users\dell\downloads\spe project\main.cpp
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	<sys/time.h>
+

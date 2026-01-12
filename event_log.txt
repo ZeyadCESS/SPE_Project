@@ -1,0 +1,60 @@
+======================== FUNCTION CALL EVENT LOG =========================
+
+Execution started at program time: 0.000000 seconds
+
+Time(s)         Event      Function                  Related To                Depth     
+--------------- ---------- ------------------------- ------------------------- ----------
+0.000000        ENTER      main                      PROGRAM                   0         
+0.000000        CALL       main_workflow             main                      1         
+0.000000        ENTER      main_workflow             main                      1         
+0.000000        CALL       initialize_system         main_workflow             2         
+0.000000        ENTER      initialize_system         main_workflow             2         
+0.000000        EXIT       initialize_system         initialize_system         3         
+0.000000        CALL       process_data              main_workflow             2         
+0.000000        ENTER      process_data              main_workflow             2         
+0.000000        CALL       helper_function_1         process_data              3         
+0.000000        ENTER      helper_function_1         process_data              3         
+0.015625        EXIT       helper_function_1         helper_function_1         4         
+0.015625        CALL       helper_function_2         process_data              3         
+0.015625        ENTER      helper_function_2         process_data              3         
+0.020637        EXIT       helper_function_2         helper_function_2         4         
+0.038391        EXIT       process_data              process_data              3         
+0.042388        EXIT       main_workflow             main_workflow             2         
+0.042388        CALL       process_data              main                      1         
+0.042388        ENTER      process_data              main                      1         
+0.042388        CALL       helper_function_1         process_data              2         
+0.042388        ENTER      helper_function_1         process_data              2         
+0.046453        EXIT       helper_function_1         helper_function_1         3         
+0.046453        CALL       helper_function_2         process_data              2         
+0.046453        ENTER      helper_function_2         process_data              2         
+0.046453        EXIT       helper_function_2         helper_function_2         3         
+0.062096        EXIT       process_data              process_data              2         
+0.062096        CALL       process_data              main                      1         
+0.062096        ENTER      process_data              main                      1         
+0.062096        CALL       helper_function_1         process_data              2         
+0.062096        ENTER      helper_function_1         process_data              2         
+0.062096        EXIT       helper_function_1         helper_function_1         3         
+0.062096        CALL       helper_function_2         process_data              2         
+0.062096        ENTER      helper_function_2         process_data              2         
+0.062096        EXIT       helper_function_2         helper_function_2         3         
+0.077702        EXIT       process_data              process_data              2         
+0.077702        EXIT       main                      main                      1         
+
+
+======================== CALL RELATIONSHIP SUMMARY ========================
+
+Caller                    -> Callee                    Count      Total Time(s)  
+------------------------- -> ------------------------- ---------- ---------------
+main                      -> main_workflow             1          0.000000       
+main_workflow             -> initialize_system         1          0.000000       
+main_workflow             -> process_data              1          0.000000       
+process_data              -> helper_function_1         3          0.000000       
+process_data              -> helper_function_2         3          0.019690       
+main                      -> process_data              2          0.104484       
+
+
+======================== EXECUTION STATISTICS ========================
+
+Total events logged: 35
+Total functions executed: 6
+Total unique call relationships: 6
